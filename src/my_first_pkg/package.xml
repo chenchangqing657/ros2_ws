@@ -8,6 +8,9 @@
 
   <depend>rclpy</depend>
   <depend>std_msgs</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>example_interfaces</depend>
+  <depend>my_interfaces</depend>
 
   <export>
     <build_type>ament_python</build_type>
