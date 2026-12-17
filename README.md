@@ -13,7 +13,7 @@ ROS2 Jazzy 学习工作空间。`my_first_pkg` 是跟着教程手敲的最小练
 ## 怎么跑
 
 ```bash
-colcon build --packages-select my_first_pkg
+colcon build --packages-up-to my_first_pkg
 source install/setup.bash
 ros2 run my_first_pkg talker      # 终端 A
 ros2 run my_first_pkg listener    # 终端 B
